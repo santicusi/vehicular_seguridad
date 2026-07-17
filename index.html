@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Candado con Alarma 120dB para Moto | Pago Contra Entrega — Seguridad Vehicular</title>
+<meta name="description" content="El candado con alarma de 120dB que usan los motociclistas pro. Garantía de por vida. Pago contra entrega en toda Colombia. Pídelo por WhatsApp.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rojo:#D8262C;
+  --rojo-oscuro:#A81B20;
+  --negro:#141414;
+  --carbon:#1F1F1F;
+  --gris-fondo:#F5F5F7;
+  --gris-borde:#E4E4E7;
+  --gris-texto:#5C5C62;
+  --blanco:#FFFFFF;
+  --whatsapp:#25D366;
+  --whatsapp-oscuro:#1DA851;
+  --estrella:#FFB400;
+  --verde-ok:#1B8A3E;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--negro);background:var(--blanco);line-height:1.55}
+img{max-width:100%;display:block}
+h1,h2,h3,.display{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.5px;line-height:1.08}
+.container{max-width:1120px;margin:0 auto;padding:0 20px}
+.section{padding:56px 0}
+.section-alt{background:var(--gris-fondo)}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;color:var(--rojo);text-transform:uppercase;letter-spacing:2px;margin-bottom:8px}
+.h2{font-size:clamp(30px,4.5vw,44px);font-weight:800;margin-bottom:12px}
+.center{text-align:center}
+
+/* ===== Barra superior de anuncio ===== */
+.topbar{background:var(--negro);color:#fff;text-align:center;padding:9px 14px;font-size:13.5px;font-weight:600}
+.topbar b{color:#FFD166}
+
+/* ===== Header ===== */
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--gris-borde);box-shadow:0 1px 8px rgba(0,0,0,.05)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:10px 20px;max-width:1120px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--negro)}
+.brand img{width:52px;height:52px}
+.brand-name{font-family:'Barlow Condensed';font-weight:800;font-size:22px;text-transform:uppercase;line-height:1}
+.brand-name span{color:var(--rojo);display:block;font-size:13px;letter-spacing:3px;font-weight:700}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;cursor:pointer;text-decoration:none;font-weight:700;border-radius:10px;transition:transform .12s ease, box-shadow .12s ease, background .12s ease}
+.btn:active{transform:scale(.97)}
+.btn-wa{background:var(--whatsapp);color:#fff;padding:12px 20px;font-size:15.5px;box-shadow:0 4px 14px rgba(37,211,102,.35)}
+.btn-wa:hover{background:var(--whatsapp-oscuro)}
+.btn-wa svg{flex:none}
+.btn-lg{padding:16px 28px;font-size:17px;border-radius:12px}
+.btn-block{width:100%}
+.btn-negro{background:var(--negro);color:#fff;padding:14px 24px;font-size:15px}
+.btn-negro:hover{background:var(--carbon)}
+
+/* ===== Hero ===== */
+.hero{padding:34px 0 50px}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:start}
+.badges-row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:#FFF1F1;color:var(--rojo);border:1px solid #F5C6C7;font-size:12.5px;font-weight:700;padding:5px 11px;border-radius:100px}
+.chip-dark{background:var(--negro);color:#fff;border-color:var(--negro)}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800;margin-bottom:12px}
+.hero h1 em{font-style:normal;color:var(--rojo)}
+.hero-sub{font-size:17px;color:var(--gris-texto);margin-bottom:18px;max-width:480px}
+.rating-line{display:flex;align-items:center;gap:10px;margin-bottom:18px;font-size:14.5px;font-weight:600}
+.stars{color:var(--estrella);letter-spacing:2px;font-size:17px}
+
+/* Mega banner contraentrega */
+.cod-banner{background:linear-gradient(100deg,var(--rojo) 0%,var(--rojo-oscuro) 100%);color:#fff;border-radius:14px;padding:18px 22px;display:flex;align-items:center;gap:16px;margin-bottom:16px;box-shadow:0 8px 24px rgba(216,38,44,.28)}
+.cod-banner .icono{font-size:38px;line-height:1}
+.cod-banner .titulo{font-family:'Barlow Condensed';font-size:clamp(24px,3.4vw,32px);font-weight:800;text-transform:uppercase;line-height:1.05}
+.cod-banner .detalle{font-size:13.5px;opacity:.95;font-weight:500}
+.precio-linea{display:flex;align-items:baseline;gap:12px;margin:6px 0 18px}
+.precio{font-size:20px;font-weight:700;color:var(--negro)}
+.precio small{font-size:12.5px;color:var(--gris-texto);font-weight:500;display:block}
+.tag-envio{font-size:13px;font-weight:700;color:var(--verde-ok);background:#E6F4EA;padding:4px 10px;border-radius:6px}
+.garantias{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.garantia{display:flex;gap:10px;align-items:flex-start;background:var(--gris-fondo);border:1px solid var(--gris-borde);border-radius:12px;padding:12px 14px;font-size:13.5px;font-weight:600}
+.garantia .ic{font-size:20px;line-height:1.1}
+.garantia span b{display:block;font-size:14px}
+
+/* Galería */
+.galeria .principal{background:var(--gris-fondo);border:1px solid var(--gris-borde);border-radius:16px;overflow:hidden;position:relative;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.galeria .principal img{width:100%;height:100%;object-fit:cover}
+.sello-flotante{position:absolute;top:14px;left:14px;background:var(--negro);color:#fff;font-family:'Barlow Condensed';font-weight:800;text-transform:uppercase;font-size:15px;padding:8px 14px;border-radius:8px;letter-spacing:1px;border-left:4px solid var(--rojo)}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:10px}
+.thumbs button{border:2px solid var(--gris-borde);border-radius:10px;overflow:hidden;cursor:pointer;background:var(--gris-fondo);aspect-ratio:1/1;padding:0}
+.thumbs button.activo{border-color:var(--rojo)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+
+/* ===== Franja de confianza ===== */
+.trust-strip{background:var(--negro);color:#fff;padding:18px 0}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center}
+.trust-item{font-size:13.5px;font-weight:600;display:flex;flex-direction:column;gap:4px;align-items:center}
+.trust-item .ic{font-size:24px}
+.trust-item b{font-family:'Barlow Condensed';font-size:17px;text-transform:uppercase;letter-spacing:1px}
+
+/* ===== Video ===== */
+.video-wrap{max-width:780px;margin:0 auto}
+.video-box{background:var(--negro);border-radius:18px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.22)}
+.video-box video{width:100%;display:block}
+
+/* ===== Beneficios ===== */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.card{background:#fff;border:1px solid var(--gris-borde);border-radius:16px;padding:24px;transition:box-shadow .15s ease}
+.card:hover{box-shadow:0 10px 28px rgba(0,0,0,.08)}
+.card .ic{width:52px;height:52px;border-radius:12px;background:#FFF1F1;color:var(--rojo);display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:14px}
+.card h3{font-size:21px;font-weight:800;margin-bottom:6px}
+.card p{font-size:14.5px;color:var(--gris-texto)}
+
+/* Medidor de decibeles */
+.db-meter{background:var(--carbon);border-radius:18px;padding:28px;color:#fff;margin-top:34px;display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}
+.db-num{font-family:'Barlow Condensed';font-size:74px;font-weight:800;line-height:.9;color:var(--rojo)}
+.db-num small{display:block;font-size:20px;color:#fff;letter-spacing:3px}
+.db-bars{display:flex;gap:6px;align-items:flex-end;height:70px}
+.db-bars i{flex:1;background:#3A3A3A;border-radius:3px;animation:eq 1s ease-in-out infinite alternate}
+.db-bars i:nth-child(-n+8){background:var(--rojo)}
+.db-bars i:nth-child(1){height:20%}.db-bars i:nth-child(2){height:35%;animation-delay:.1s}.db-bars i:nth-child(3){height:50%;animation-delay:.2s}.db-bars i:nth-child(4){height:70%;animation-delay:.05s}.db-bars i:nth-child(5){height:85%;animation-delay:.15s}.db-bars i:nth-child(6){height:100%;animation-delay:.25s}.db-bars i:nth-child(7){height:90%;animation-delay:.1s}.db-bars i:nth-child(8){height:75%;animation-delay:.3s}.db-bars i:nth-child(9){height:55%;animation-delay:.12s}.db-bars i:nth-child(10){height:40%;animation-delay:.22s}
+@keyframes eq{from{transform:scaleY(.6)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion: reduce){.db-bars i{animation:none}}
+.db-texto{font-size:15px;color:#D6D6D6}
+.db-texto b{color:#fff}
+
+/* ===== Cómo funciona ===== */
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.paso{background:#fff;border:1px solid var(--gris-borde);border-radius:16px;padding:24px;position:relative}
+.paso .num{position:absolute;top:-16px;left:20px;background:var(--rojo);color:#fff;font-family:'Barlow Condensed';font-weight:800;font-size:19px;width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center}
+.paso h3{font-size:20px;margin:8px 0 6px}
+.paso p{font-size:14.5px;color:var(--gris-texto)}
+
+/* ===== Reseñas ===== */
+.resenas-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:14px}
+.score-box{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--gris-borde);border-radius:14px;padding:14px 20px}
+.score-num{font-family:'Barlow Condensed';font-size:46px;font-weight:800;line-height:1}
+.resenas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.resena{background:#fff;border:1px solid var(--gris-borde);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.resena-top{display:flex;align-items:center;gap:12px}
+.avatar{width:44px;height:44px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:16px;flex:none}
+.resena .nombre{font-weight:700;font-size:14.5px}
+.resena .meta{font-size:12px;color:var(--gris-texto)}
+.resena .txt{font-size:14px;color:#333}
+.resena .foto{border-radius:10px;overflow:hidden;background:var(--gris-fondo);aspect-ratio:16/10}
+.resena .foto img{width:100%;height:100%;object-fit:cover}
+.verificado{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:700;color:var(--verde-ok)}
+
+/* ===== FAQ ===== */
+.faq{max-width:760px;margin:26px auto 0}
+.faq details{background:#fff;border:1px solid var(--gris-borde);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.faq summary{cursor:pointer;padding:16px 18px;font-weight:700;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq summary::after{content:"+";font-size:22px;color:var(--rojo);font-weight:600}
+.faq details[open] summary::after{content:"–"}
+.faq .resp{padding:0 18px 16px;font-size:14.5px;color:var(--gris-texto)}
+
+/* ===== CTA final ===== */
+.cta-final{background:linear-gradient(120deg,var(--negro),#2B2B2B);color:#fff;border-radius:22px;padding:44px 30px;text-align:center;position:relative;overflow:hidden}
+.cta-final::before{content:"";position:absolute;inset:0;background:radial-gradient(600px 200px at 80% 0%,rgba(216,38,44,.35),transparent)}
+.cta-final>*{position:relative}
+.cta-final h2{font-size:clamp(30px,4.5vw,46px);font-weight:800;margin-bottom:8px}
+.cta-final p{color:#CFCFCF;margin-bottom:22px;font-size:16px}
+
+/* ===== Footer ===== */
+footer{background:var(--negro);color:#9A9A9A;padding:34px 0;margin-top:56px;font-size:13.5px}
+.footer-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;align-items:center}
+.footer-brand{display:flex;align-items:center;gap:10px;color:#fff;font-family:'Barlow Condensed';font-weight:800;font-size:19px;text-transform:uppercase}
+.footer-brand img{width:44px;height:44px}
+
+/* ===== WhatsApp flotante ===== */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:90;width:62px;height:62px;border-radius:50%;background:var(--whatsapp);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(37,211,102,.5);animation:pulso 2s infinite}
+.wa-float:hover{background:var(--whatsapp-oscuro)}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@media (prefers-reduced-motion: reduce){.wa-float{animation:none}}
+
+/* ===== Barra fija inferior móvil ===== */
+.mobile-bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:80;background:#fff;border-top:1px solid var(--gris-borde);padding:10px 14px;gap:12px;align-items:center;box-shadow:0 -4px 18px rgba(0,0,0,.08)}
+.mobile-bar .p{font-size:15px;font-weight:700}
+.mobile-bar .p small{display:block;font-size:11px;color:var(--verde-ok);font-weight:700}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .galeria{order:-1}
+  .cards,.pasos,.resenas{grid-template-columns:1fr}
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  .db-meter{grid-template-columns:1fr;text-align:center}
+  .db-bars{margin-top:6px}
+  .garantias{grid-template-columns:1fr}
+  .mobile-bar{display:flex}
+  body{padding-bottom:72px}
+  .wa-float{bottom:86px}
+  .nav .btn-wa{padding:10px 14px;font-size:13.5px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">🔥 <b>OFERTA DE LANZAMIENTO</b> — Envío GRATIS en Medellín con entrega el mismo día</div>
+
+<header>
+  <div class="nav">
+    <a class="brand" href="#inicio">
+      <img src="logo.png" alt="Seguridad Vehicular logo">
+      <div class="brand-name">Seguridad <span>Vehicular</span></div>
+    </a>
+    <a class="btn btn-wa" href="https://wa.me/573216561829?text=Hola%2C%20quiero%20el%20candado%20con%20alarma%20para%20mi%20moto%20%F0%9F%8F%8D%EF%B8%8F" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.91 9.87zm8.43-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.94L.07 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4z"/></svg>
+      Pedir por WhatsApp
+    </a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+
+    <!-- Galería: reemplaza imagen1.jpg ... imagen5.jpg con las fotos reales del producto -->
+    <div class="galeria">
+      <div class="principal">
+        <span class="sello-flotante">🏍️ El que usan los pro</span>
+        <img id="img-principal" src="imagen1.png" alt="Candado con alarma 120dB para moto">
+      </div>
+      <div class="thumbs">
+        <button class="activo" onclick="cambiarImagen(this,'imagen1.png')"><img src="imagen1.png" alt="Foto 1 del candado"></button>
+        <button onclick="cambiarImagen(this,'imagen2.png')"><img src="imagen2.png" alt="Foto 2 del candado"></button>
+        <button onclick="cambiarImagen(this,'imagen3.png')"><img src="imagen3.png" alt="Foto 3 del candado"></button>
+        <button onclick="cambiarImagen(this,'imagen4.jpg')"><img src="imagen4.jpg" alt="Foto 4 del candado"></button>
+        <button onclick="cambiarImagen(this,'imagen5.png')"><img src="imagen5.png" alt="Foto 5 del candado"></button>
+      </div>
+    </div>
+
+    <div>
+      <div class="badges-row">
+        <span class="chip chip-dark">⚡ Alarma 120 dB</span>
+        <span class="chip">🔋 Recargable USB-C</span>
+        <span class="chip">🛡️ Garantía de por vida</span>
+      </div>
+
+      <h1>El candado con alarma que usan los <em>motociclistas pro</em></h1>
+      <p class="hero-sub">Bloquea el disco de tu moto y dispara una sirena de 120 dB apenas alguien la toca. Probado por miles de motociclistas profesionales. Construido para durar toda la vida: <strong>si se daña, te lo cambiamos.</strong></p>
+
+      <div class="rating-line">
+        <span class="stars">★★★★★</span> 4.9/5 · +820 motociclistas lo recomiendan
+      </div>
+
+      <div class="cod-banner">
+        <div class="icono">📦</div>
+        <div>
+          <div class="titulo">Pago contra entrega</div>
+          <div class="detalle">Pagas cuando lo tengas en tus manos · Envíos a toda Colombia</div>
+        </div>
+      </div>
+
+      <div class="precio-linea">
+        <div class="precio">$150.000 <small>por unidad · precio final, sin costos ocultos</small></div>
+        <span class="tag-envio">Envío GRATIS a todo el país</span>
+      </div>
+
+      <a class="btn btn-wa btn-lg btn-block" href="https://wa.me/573216561829?text=Hola%2C%20quiero%20pedir%20el%20candado%20con%20alarma%20con%20pago%20contra%20entrega%20%E2%9C%85" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.91 9.87zm8.43-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.94L.07 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4z"/></svg>
+        Pedir ahora — pago contra entrega
+      </a>
+
+      <div class="garantias">
+        <div class="garantia"><span class="ic">🛡️</span><span><b>Garantía de por vida</b>Este candado nunca se daña. Si falla, te lo reponemos.</span></div>
+        <div class="garantia"><span class="ic">🚚</span><span><b>Entrega el mismo día</b>En Medellín y el Valle de Aburrá.</span></div>
+        <div class="garantia"><span class="ic">💵</span><span><b>Riesgo cero</b>Revisas el producto y pagas al recibirlo.</span></div>
+        <div class="garantia"><span class="ic">🎥</span><span><b>Te lo mostramos en vivo</b>Pide un video real por WhatsApp antes de comprar.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FRANJA DE CONFIANZA ============ -->
+<div class="trust-strip">
+  <div class="container trust-grid">
+    <div class="trust-item"><span class="ic">📦</span><b>Contra entrega</b>Pagas al recibir</div>
+    <div class="trust-item"><span class="ic">🇨🇴</span><b>Toda Colombia</b>Enviamos con transportadora</div>
+    <div class="trust-item"><span class="ic">🛡️</span><b>Garantía total</b>De por vida</div>
+    <div class="trust-item"><span class="ic">💬</span><b>Atención humana</b>Te asesoramos por WhatsApp</div>
+  </div>
+</div>
+
+<!-- ============ VIDEO ============ -->
+<section class="section section-alt" id="video">
+  <div class="container center">
+    <span class="eyebrow">Míralo en acción</span>
+    <h2 class="h2">Así suena cuando alguien toca tu moto</h2>
+    <p style="color:var(--gris-texto);max-width:560px;margin:0 auto 26px">Sensor de movimiento inteligente: primer toque, pitido de advertencia. Segundo toque, sirena de 120 dB que se escucha a una cuadra.</p>
+    <div class="video-wrap">
+      <div class="video-box">
+        <!-- Reemplaza video1.mp4 con el video real del producto funcionando -->
+        <video src="video1.mp4" controls playsinline preload="metadata" poster="imagen2.png"></video>
+      </div>
+    </div>
+    <div style="margin-top:26px">
+      <a class="btn btn-wa btn-lg" href="https://wa.me/573216561829?text=Hola%2C%20vi%20el%20video%20del%20candado%20y%20quiero%20pedirlo%20%F0%9F%94%8A" target="_blank" rel="noopener">Quiero el mío — pedir por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFICIOS ============ -->
+<section class="section" id="beneficios">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Por qué es el mejor</span>
+      <h2 class="h2">Diseñado para que tu moto no se mueva de donde la dejaste</h2>
+    </div>
+    <div class="cards">
+      <div class="card"><div class="ic">🔊</div><h3>Sirena de 120 dB</h3><p>Tan fuerte como un concierto. El ladrón huye y todo el mundo voltea a mirar. Sensibilidad calibrada para no sonar con el viento.</p></div>
+      <div class="card"><div class="ic">🔋</div><h3>Recargable por USB-C</h3><p>Olvídate de pilas. Una carga con el mismo cable de tu celular dura meses de uso diario.</p></div>
+      <div class="card"><div class="ic">🔩</div><h3>Acero que nunca se daña</h3><p>Cuerpo metálico macizo con pasador de 7 mm anti-taladro. Resistente a lluvia, sol y golpes. Por eso damos garantía de por vida.</p></div>
+      <div class="card"><div class="ic">⚡</div><h3>Se instala en 3 segundos</h3><p>Lo pones en el disco de freno, presionas y listo: queda armado. Sin herramientas ni instalación.</p></div>
+      <div class="card"><div class="ic">🟢</div><h3>Cable recordatorio incluido</h3><p>Cable de acero verde neón de 1.8 m que conectas al manubrio para que nunca arranques con el candado puesto.</p></div>
+      <div class="card"><div class="ic">🏍️</div><h3>Sirve para todas las motos</h3><p>Compatible con cualquier moto, bicicleta, e-bike o scooter con freno de disco. El favorito de los motociclistas pro.</p></div>
+    </div>
+
+    <div class="db-meter">
+      <div class="db-num">120<small>DECIBELES</small></div>
+      <div>
+        <div class="db-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p class="db-texto" style="margin-top:14px"><b>¿Qué tan duro suena?</b> Más fuerte que un pito de camión (110 dB) y al nivel de una sierra eléctrica. Imposible de ignorar: el ladrón suelta la moto y corre.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO COMPRAR ============ -->
+<section class="section section-alt" id="como-comprar">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Sin fricciones</span>
+      <h2 class="h2">Comprar es así de fácil</h2>
+    </div>
+    <div class="pasos">
+      <div class="paso"><span class="num">1</span><h3>Escríbenos al WhatsApp</h3><p>Toca cualquier botón verde. Te respondemos al instante, te mandamos fotos, videos y hasta audios mostrándote el candado real.</p></div>
+      <div class="paso"><span class="num">2</span><h3>Confirmas tu pedido</h3><p>Nos das tu dirección y teléfono. Sin pagos por adelantado, sin consignaciones, sin riesgo.</p></div>
+      <div class="paso"><span class="num">3</span><h3>Recibes y pagas</h3><p>Te llega a la puerta de tu casa. Lo revisas, lo pruebas y ahí sí pagas. En Medellín te llega el mismo día.</p></div>
+    </div>
+    <div class="center" style="margin-top:30px">
+      <a class="btn btn-wa btn-lg" href="https://wa.me/573216561829?text=Hola%2C%20quiero%20hacer%20mi%20pedido%20con%20pago%20contra%20entrega%20%F0%9F%93%A6" target="_blank" rel="noopener">Empezar mi pedido</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEÑAS ============ -->
+<!-- ⚠️ IMPORTANTE: estas reseñas son EJEMPLOS DE MUESTRA para el diseño.
+     Antes de publicar la página, reemplázalas por testimonios REALES de tus
+     primeros clientes (nombre, moto, ciudad, foto y texto reales, con su permiso).
+     Publicar reseñas inventadas es publicidad engañosa y puede hacer que
+     Google Ads desapruebe la página. Las fotos van como resena1.jpg, resena2.jpg, resena3.jpg -->
+<section class="section" id="resenas">
+  <div class="container">
+    <div class="resenas-head">
+      <div>
+        <span class="eyebrow">Clientes reales</span>
+        <h2 class="h2" style="margin-bottom:0">Motociclistas que ya duermen tranquilos</h2>
+      </div>
+      <div class="score-box">
+        <div class="score-num">4.9</div>
+        <div><div class="stars">★★★★★</div><div style="font-size:12.5px;color:var(--gris-texto);font-weight:600">Basado en compras verificadas</div></div>
+      </div>
+    </div>
+
+    <div class="resenas">
+      <div class="resena">
+        <div class="resena-top">
+          <div class="avatar" style="background:#D8262C">CM</div>
+          <div><div class="nombre">Carlos Muñoz</div><div class="meta">Pulsar NS 200 · Medellín, Belén</div></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="txt">"Me la habían intentado robar dos veces en el trabajo. Desde que le puse este candado, una vez la tocaron y la alarma sonó tan duro que salió corriendo hasta el vigilante. Vale cada peso."</p>
+        <div class="foto"><img src="resena1.jpg" alt="Foto del candado instalado en Pulsar NS 200"></div>
+        <span class="verificado">✔ Compra verificada · Pago contra entrega</span>
+      </div>
+
+      <div class="resena">
+        <div class="resena-top">
+          <div class="avatar" style="background:#141414">LR</div>
+          <div><div class="nombre">Laura Restrepo</div><div class="meta">NKD 125 · Envigado</div></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="txt">"Dudaba porque nunca compro por internet, pero como era contra entrega no arriesgaba nada. Me mandaron videos por WhatsApp del candado sonando antes de pedirlo. Llegó el mismo día. Súper recomendados."</p>
+        <div class="foto"><img src="resena2.jpg" alt="Foto del candado en NKD 125"></div>
+        <span class="verificado">✔ Compra verificada · Pago contra entrega</span>
+      </div>
+
+      <div class="resena">
+        <div class="resena-top">
+          <div class="avatar" style="background:#8A1B1F">JG</div>
+          <div><div class="nombre">Jorge Gómez</div><div class="meta">FZ 2.0 · Bogotá, Kennedy</div></div>
+        </div>
+        <div class="stars">★★★★★</div>
+        <p class="txt">"Trabajo en domicilios y la moto es mi herramienta. Lo uso todos los días hace 3 meses, le ha llovido encima y funciona perfecto. La batería la he cargado una sola vez. El cable verde salva: nunca arranco con el candado puesto."</p>
+        <div class="foto"><img src="resena3.jpg" alt="Foto del candado en FZ 2.0"></div>
+        <span class="verificado">✔ Compra verificada · Pago contra entrega</span>
+      </div>
+    </div>
+
+    <div class="center" style="margin-top:30px">
+      <a class="btn btn-negro" href="https://wa.me/573216561829?text=Hola%2C%20quiero%20ver%20m%C3%A1s%20opiniones%20y%20videos%20reales%20del%20candado" target="_blank" rel="noopener">💬 Pídenos más videos y opiniones reales</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div class="center">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2 class="h2">Resolvemos tus dudas</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>¿De verdad pago solo cuando reciba el candado?</summary>
+        <p class="resp">Sí. Haces el pedido por WhatsApp sin pagar nada. Cuando la transportadora te lo entregue en tu casa, lo revisas y ahí pagas en efectivo. Riesgo cero.</p>
+      </details>
+      <details>
+        <summary>¿Sirve para mi moto?</summary>
+        <p class="resp">Sirve para cualquier moto con freno de disco (el 99% de las motos en Colombia): Pulsar, NKD, FZ, AKT, Boxer, Duke, scooters y también bicicletas y e-bikes. Si tienes dudas, mándanos una foto de tu moto por WhatsApp y te confirmamos al instante.</p>
+      </details>
+      <details>
+        <summary>¿Cómo funciona la garantía de por vida?</summary>
+        <p class="resp">Este candado está construido en acero macizo y no se daña con el uso. Si llegara a fallar por defecto de fábrica, nos escribes por WhatsApp y te lo reponemos. Así de simple.</p>
+      </details>
+      <details>
+        <summary>¿La alarma no suena sola con el viento o los carros que pasan?</summary>
+        <p class="resp">No. El sensor tiene una calibración inteligente: al primer movimiento da un pitido corto de advertencia, y solo si detecta manipulación de nuevo dispara la sirena completa de 120 dB.</p>
+      </details>
+      <details>
+        <summary>¿Cuánto se demora el envío?</summary>
+        <p class="resp">En Medellín y el Valle de Aburrá: el mismo día y gratis. Al resto de Colombia: 1 a 3 días hábiles con transportadora, con pago contra entrega.</p>
+      </details>
+      <details>
+        <summary>¿Cómo cargo la batería?</summary>
+        <p class="resp">Con cualquier cable USB-C (el mismo de la mayoría de celulares, incluido en la caja). Una carga completa dura meses de uso normal, y el candado te avisa cuando la batería está baja.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-final">
+      <h2>Tu moto vale millones.<br>Protegerla cuesta $150.000 una sola vez.</h2>
+      <p>Pídelo hoy con pago contra entrega. Si estás en Medellín, esta noche ya duermes tranquilo.</p>
+      <a class="btn btn-wa btn-lg" href="https://wa.me/573216561829?text=Hola%2C%20quiero%20proteger%20mi%20moto%20con%20el%20candado%20de%20alarma%20%F0%9F%9B%A1%EF%B8%8F" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.91 9.87zm8.43-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.94L.07 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4z"/></svg>
+        Pedir mi candado ahora
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-grid">
+    <div class="footer-brand"><img src="logo.png" alt="Seguridad Vehicular">Seguridad Vehicular</div>
+    <div>Medellín, Colombia · Envíos a todo el país<br>WhatsApp: +57 321 656 1829</div>
+    <div>© 2026 Seguridad Vehicular. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-float" href="https://wa.me/573216561829?text=Hola%2C%20quiero%20informaci%C3%B3n%20del%20candado%20con%20alarma%20%F0%9F%94%90" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.11 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35zM12.05 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.85 9.85 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 7 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.91 9.87zm8.43-18.3A11.8 11.8 0 0 0 12.05 0C5.5 0 .16 5.33.16 11.9c0 2.1.55 4.14 1.59 5.94L.07 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.33 11.89-11.9 0-3.18-1.24-6.16-3.47-8.4z"/></svg>
+</a>
+
+<!-- Barra fija inferior en móvil -->
+<div class="mobile-bar">
+  <div class="p">$150.000<small>Pago contra entrega ✔</small></div>
+  <a class="btn btn-wa btn-block" href="https://wa.me/573216561829?text=Hola%2C%20quiero%20pedir%20el%20candado%20con%20alarma%20%F0%9F%8F%8D%EF%B8%8F" target="_blank" rel="noopener" style="flex:1">Pedir por WhatsApp</a>
+</div>
+
+<script>
+function cambiarImagen(btn, src){
+  document.getElementById('img-principal').src = src;
+  document.querySelectorAll('.thumbs button').forEach(function(b){ b.classList.remove('activo'); });
+  btn.classList.add('activo');
+}
+</script>
+</body>
+</html>
