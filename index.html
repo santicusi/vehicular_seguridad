@@ -9,15 +9,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-<!-- Google tag (gtag.js) — etiqueta base de Google Ads, OBLIGATORIA para que funcione el rastreo -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17873142390"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-17873142390');
-</script>
 <style>
 :root{
   --rojo:#D8262C;
@@ -292,22 +283,67 @@ footer{background:var(--negro);color:#9A9A9A;padding:34px 0;margin-top:56px;font
 </div>
 
 <!-- ============ VIDEO ============ -->
+<style>
+/* Portada cuadrada con botón de play animado */
+.video-cover{position:relative;aspect-ratio:1/1;max-width:520px;margin:0 auto;border-radius:18px;overflow:hidden;cursor:pointer;box-shadow:0 16px 40px rgba(0,0,0,.22);background:var(--negro)}
+.video-cover img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.video-cover:hover img{transform:scale(1.05)}
+.video-cover::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.65) 100%)}
+.play-btn{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:92px;height:92px;border-radius:50%;background:var(--rojo);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(216,38,44,.55);animation:latido 1.6s ease-in-out infinite}
+.play-btn::before{content:"";position:absolute;inset:-12px;border-radius:50%;border:3px solid rgba(216,38,44,.55);animation:onda 1.6s ease-out infinite}
+.play-btn svg{margin-left:6px}
+@keyframes latido{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.1)}}
+@keyframes onda{0%{transform:scale(.9);opacity:1}100%{transform:scale(1.5);opacity:0}}
+.play-texto{position:absolute;bottom:0;left:0;right:0;z-index:2;padding:18px 16px;color:#fff;text-align:center}
+.play-texto b{display:block;font-family:'Barlow Condensed';font-size:24px;text-transform:uppercase;letter-spacing:1px;line-height:1.1}
+.play-texto span{font-size:13.5px;opacity:.9}
+.video-player{display:none;max-width:780px;margin:0 auto}
+.video-player.visible{display:block;animation:aparecer .4s ease}
+.video-cover.oculto{display:none}
+@keyframes aparecer{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){.play-btn,.play-btn::before{animation:none}}
+@media (max-width:600px){.play-btn{width:76px;height:76px}.play-texto b{font-size:20px}}
+</style>
+
 <section class="section section-alt" id="video">
   <div class="container center">
     <span class="eyebrow">Míralo en acción</span>
     <h2 class="h2">Así suena cuando alguien toca tu moto</h2>
     <p style="color:var(--gris-texto);max-width:560px;margin:0 auto 26px">Sensor de movimiento inteligente: primer toque, pitido de advertencia. Segundo toque, sirena de 120 dB que se escucha a una cuadra.</p>
-    <div class="video-wrap">
-      <div class="video-box">
-        <!-- Reemplaza video1.mp4 con el video real del producto funcionando -->
-        <video src="video1.mp4" controls playsinline preload="metadata" poster="imagen2.png"></video>
+
+    <!-- Portada cuadrada: al tocarla se abre el video -->
+    <div class="video-cover" id="videoCover" onclick="reproducirVideo()" role="button" aria-label="Reproducir video del producto" tabindex="0" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();reproducirVideo()}">
+      <img src="imagen2.png" alt="Candado con alarma instalado en la moto">
+      <button class="play-btn" type="button" aria-hidden="true" tabindex="-1">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <div class="play-texto">
+        <b>▶ Reproduce el video</b>
+        <span>Conoce el producto y escucha la alarma de 120 dB</span>
       </div>
     </div>
+
+    <!-- Video real: aparece rectangular al dar clic -->
+    <div class="video-player" id="videoPlayer">
+      <div class="video-box">
+        <video id="videoProducto" src="Video1.mp4" controls playsinline preload="metadata"></video>
+      </div>
+    </div>
+
     <div style="margin-top:26px">
       <a class="btn btn-wa btn-lg" href="https://wa.me/573216561829?text=Hola%2C%20vi%20el%20video%20del%20candado%20y%20quiero%20pedirlo%20%F0%9F%94%8A" target="_blank" rel="noopener">Quiero el mío — pedir por WhatsApp</a>
     </div>
   </div>
 </section>
+
+<script>
+function reproducirVideo(){
+  document.getElementById('videoCover').classList.add('oculto');
+  document.getElementById('videoPlayer').classList.add('visible');
+  var v = document.getElementById('videoProducto');
+  v.play();
+}
+</script>
 
 <!-- ============ BENEFICIOS ============ -->
 <section class="section" id="beneficios">
@@ -488,18 +524,6 @@ function cambiarImagen(btn, src){
   document.querySelectorAll('.thumbs button').forEach(function(b){ b.classList.remove('activo'); });
   btn.classList.add('activo');
 }
-</script>
-
-<!-- Event snippet for Contacto WhatsApp conversion page -->
-<!-- Rastreo de conversión de Google Ads: se dispara al hacer clic en CUALQUIER botón/enlace de WhatsApp de la página (los 8 actuales y los que agregues después) -->
-<script>
-document.addEventListener('DOMContentLoaded', function(){
-  document.querySelectorAll('a[href*="wa.me"]').forEach(function(enlace){
-    enlace.addEventListener('click', function(){
-      gtag('event', 'conversion', {'send_to': 'AW-17873142390/G7gnCKCcsOIbEPaEyspC'});
-    });
-  });
-});
 </script>
 </body>
 </html>
