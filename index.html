@@ -9,6 +9,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Google tag (gtag.js) — etiqueta base de Google Ads, OBLIGATORIA para que funcione el rastreo -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17873142390"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17873142390');
+</script>
 <style>
 :root{
   --rojo:#D8262C;
@@ -479,6 +488,18 @@ function cambiarImagen(btn, src){
   document.querySelectorAll('.thumbs button').forEach(function(b){ b.classList.remove('activo'); });
   btn.classList.add('activo');
 }
+</script>
+
+<!-- Event snippet for Contacto WhatsApp conversion page -->
+<!-- Rastreo de conversión de Google Ads: se dispara al hacer clic en CUALQUIER botón/enlace de WhatsApp de la página (los 8 actuales y los que agregues después) -->
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  document.querySelectorAll('a[href*="wa.me"]').forEach(function(enlace){
+    enlace.addEventListener('click', function(){
+      gtag('event', 'conversion', {'send_to': 'AW-17873142390/G7gnCKCcsOIbEPaEyspC'});
+    });
+  });
+});
 </script>
 </body>
 </html>
